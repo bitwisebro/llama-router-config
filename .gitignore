@@ -1,0 +1,18 @@
+# Model weights and multimodal projectors
+*.gguf
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.onnx
+
+# Local runtime binaries and temporary archives
+llama-cuda/
+.tmp-*/
+*.zip
+
+# OS and log files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
