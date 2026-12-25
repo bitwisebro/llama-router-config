@@ -89,6 +89,7 @@ Common options:
 
 - **Web UI:** `http://127.0.0.1:1111`
 - **OpenAI-compatible API:** `http://127.0.0.1:1111/v1`
+- **Chat Completions:** `POST http://127.0.0.1:1111/v1/chat/completions`
 - **Models & resolved args:** `http://127.0.0.1:1111/models` (and `/v1/models`)
 
 ## Notes

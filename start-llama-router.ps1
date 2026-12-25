@@ -111,6 +111,7 @@ if ($Models.Count -eq 0) {
 Write-Host "`n[ ENDPOINTS ]" -ForegroundColor Yellow
 Write-Host "  Web UI     : $DisplayURL"
 Write-Host "  OpenAI API : $DisplayURL/v1"
+Write-Host "  Chat API   : $DisplayURL/v1/chat/completions"
 Write-Host "  Models     : $DisplayURL/v1/models"
 if ($Lan) {
     if ($LanIPs.Count -gt 0) {
