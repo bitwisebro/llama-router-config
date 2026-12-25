@@ -8,7 +8,8 @@ Only scripts, presets, and documentation are tracked in Git. All model weights (
 
 ```text
 C:\Models\
-├── start-llama-router.ps1      # Router launcher with hardware/backend banner
+├── start-llama-router.ps1      # Windows PowerShell launcher
+├── start-llama-router.sh       # Linux/macOS Bash launcher
 ├── models.ini                  # Shared defaults ([*]) and per-model presets
 ├── README.md
 ├── .gitignore
@@ -48,6 +49,8 @@ Per-model overrides:
 
 ## Usage
 
+### Windows (PowerShell)
+
 Start the router with default settings (localhost only, port `1111`):
 
 ```powershell
@@ -71,6 +74,18 @@ Common options:
 
 # Use a different folder or preset file
 .\start-llama-router.ps1 -ModelDir "F:\Models" -PresetFile "F:\Models\models.ini"
+```
+
+### Linux / macOS (Bash)
+
+```bash
+chmod +x ./start-llama-router.sh
+./start-llama-router.sh
+
+# Common options
+./start-llama-router.sh --port 8080 --threads 6
+./start-llama-router.sh --context 4096 --idle-seconds 600 --lan
+./start-llama-router.sh --model-dir ~/models --preset-file ~/models/models.ini
 ```
 
 ### Parameters
